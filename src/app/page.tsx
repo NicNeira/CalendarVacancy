@@ -12,7 +12,7 @@ export default function Home() {
                         <h1 className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to to-blue-300 dark:from-green-300 dark:to-white p-4">Vacancy Planner</h1>
                     </div>
                 </div>
-                <div className="dark:text-white">
+                <div className="dark:text-white overflow-x-auto">
                     <Calendar />
                 </div>
             </div>

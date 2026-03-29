@@ -134,6 +134,121 @@ export const feriadosChile2025 = [
     }
 ];
 
+export const feriadosChile2026 = [
+    {
+        nombre: 'Año Nuevo',
+        comentarios: null,
+        fecha: '2026-01-01',
+        irrenunciable: '1',
+        tipo: 'Civil'
+    },
+    {
+        nombre: 'Viernes Santo',
+        comentarios: null,
+        fecha: '2026-04-03',
+        irrenunciable: '0',
+        tipo: 'Religioso'
+    },
+    {
+        nombre: 'Sábado Santo',
+        comentarios: null,
+        fecha: '2026-04-04',
+        irrenunciable: '0',
+        tipo: 'Religioso'
+    },
+    {
+        nombre: 'Día Nacional del Trabajo',
+        comentarios: null,
+        fecha: '2026-05-01',
+        irrenunciable: '1',
+        tipo: 'Civil'
+    },
+    {
+        nombre: 'Día de las Glorias Navales',
+        comentarios: null,
+        fecha: '2026-05-21',
+        irrenunciable: '0',
+        tipo: 'Civil'
+    },
+    {
+        nombre: 'Día Nacional de los Pueblos Indígenas',
+        comentarios: null,
+        fecha: '2026-06-21',
+        irrenunciable: '0',
+        tipo: 'Civil'
+    },
+    {
+        nombre: 'San Pedro y San Pablo',
+        comentarios: null,
+        fecha: '2026-06-29',
+        irrenunciable: '0',
+        tipo: 'Religioso'
+    },
+    {
+        nombre: 'Día de la Virgen del Carmen',
+        comentarios: null,
+        fecha: '2026-07-16',
+        irrenunciable: '0',
+        tipo: 'Religioso'
+    },
+    {
+        nombre: 'Asunción de la Virgen',
+        comentarios: null,
+        fecha: '2026-08-15',
+        irrenunciable: '0',
+        tipo: 'Religioso'
+    },
+    {
+        nombre: 'Independencia Nacional',
+        comentarios: null,
+        fecha: '2026-09-18',
+        irrenunciable: '1',
+        tipo: 'Civil'
+    },
+    {
+        nombre: 'Día de las Glorias del Ejército',
+        comentarios: null,
+        fecha: '2026-09-19',
+        irrenunciable: '1',
+        tipo: 'Civil'
+    },
+    {
+        nombre: 'Encuentro de Dos Mundos',
+        comentarios: null,
+        fecha: '2026-10-12',
+        irrenunciable: '0',
+        tipo: 'Civil'
+    },
+    {
+        nombre: 'Día de las Iglesias Evangélicas y Protestantes',
+        comentarios: null,
+        fecha: '2026-10-31',
+        irrenunciable: '0',
+        tipo: 'Religioso'
+    },
+    {
+        nombre: 'Día de Todos los Santos',
+        comentarios: null,
+        fecha: '2026-11-01',
+        irrenunciable: '0',
+        tipo: 'Religioso'
+    },
+    {
+        nombre: 'Inmaculada Concepción',
+        comentarios: null,
+        fecha: '2026-12-08',
+        irrenunciable: '0',
+        tipo: 'Religioso'
+    },
+    {
+        nombre: 'Navidad',
+        comentarios: null,
+        fecha: '2026-12-25',
+        irrenunciable: '1',
+        tipo: 'Religioso'
+    }
+];
+
 export const feriadosArg2025 = [
     {
         fecha: '2025-01-01',
