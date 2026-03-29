@@ -1,0 +1,46 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id             Int         @id @default(autoincrement())
+  email          String      @unique
+  password       String
+  name           String
+  createdAt      DateTime    @default(now())
+  teamMembership TeamMember?
+}
+
+model Team {
+  id        Int          @id @default(autoincrement())
+  name      String
+  joinCode  String       @unique
+  createdAt DateTime     @default(now())
+  members   TeamMember[]
+}
+
+model TeamMember {
+  id        Int        @id @default(autoincrement())
+  userId    Int        @unique
+  teamId    Int
+  role      String     @default("MEMBER")
+  color     String
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  team      Team       @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  vacations Vacation[]
+}
+
+model Vacation {
+  id           Int        @id @default(autoincrement())
+  teamMemberId Int
+  startDate    String
+  endDate      String
+  status       String     @default("PENDING")
+  createdAt    DateTime   @default(now())
+  teamMember   TeamMember @relation(fields: [teamMemberId], references: [id], onDelete: Cascade)
+}
